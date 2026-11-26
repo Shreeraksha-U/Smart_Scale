@@ -1,4 +1,4 @@
-Smart Scale is a **Price & Weight Proportional Calculator & Comparison App** .
+Smart Scale is a **Price & Weight Proportional Calculator & Comparison App** 
 ### What's Included in SmartScale:
 
 1. **Bidirectional Proportional Calculator**:
