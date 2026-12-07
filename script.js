@@ -515,9 +515,10 @@
                         <p class="text-xs text-slate-500 dark:text-slate-400">${item.detail}</p>
                     </div>
                     <div class="flex items-center justify-between sm:justify-end gap-3 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-200/60 dark:border-slate-700/60">
-                        <span class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-lg border border-emerald-200 dark:border-emerald-800/60">
-                            ${item.badge}
-                        </span>
+<span class="text-xs font-bold px-3 py-1 rounded-lg bg-emerald-600 text-white shadow-sm flex items-center gap-1">
+    ${item.badge}
+</span>
+                            
                         <button onclick="removeSavedItem(${item.id})" class="p-1.5 text-slate-400 hover:text-rose-500 transition" title="Remove">
                             <i class="ph-bold ph-x text-sm"></i>
                         </button>
