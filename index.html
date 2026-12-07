@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SmartScale - Price & Weight Proportional Calculator</title>
+    <title>SmartScale </title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <script src="tailwind.config.js"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.png">
+
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen transition-colors duration-200 flex flex-col">
 
@@ -77,8 +79,8 @@
                     
                     <div class="space-y-4">
                         <div class="flex items-center justify-between">
-                            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/70 px-2.5 py-1 rounded-lg">
-                                  Base Product
+                            <span>
+                               <b>Base Product</b>   
                             </span>
                             <span id="unit-type-badge" class="text-xs font-medium text-slate-400 dark:text-slate-500">Solid Weight</span>
                         </div>
@@ -175,8 +177,8 @@
 
                     <div class="space-y-5">
                         <div class="flex flex-wrap items-center justify-between gap-2">
-                            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/70 px-2.5 py-1 rounded-lg">
-                                 Interactive Target Calculator
+                            <span>
+                                <b>Interactive Target Calculator</b> 
                             </span>
                             <span id="calc-direction-badge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
                                 Weight ➔ Price
@@ -305,10 +307,10 @@
                 <!-- Product A Card -->
                 <div id="card-prod-a" class="bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs transition-all relative overflow-hidden">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950 px-3 py-1 rounded-lg">
-                            Product A
+                        <span>
+                            <b>Product A</b>
                         </span>
-                        <span id="badge-winner-a" class="hidden text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 flex items-center gap-1">
+<span id="badge-winner-a" class="hidden text-xs font-bold px-3 py-1 rounded-lg bg-emerald-600 text-white shadow-sm flex items-center gap-1">
                             <i class="ph-fill ph-trophy"></i> Better Value
                         </span>
                     </div>
@@ -358,10 +360,10 @@
                 <!-- Product B Card -->
                 <div id="card-prod-b" class="bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs transition-all relative overflow-hidden">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-950 px-3 py-1 rounded-lg">
-                            Product B
+                        <span>
+                            <b>Product B</b>
                         </span>
-                        <span id="badge-winner-b" class="hidden text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 flex items-center gap-1">
+                        <span id="badge-winner-b" class="hidden text-xs font-bold px-3 py-1 rounded-lg bg-emerald-600 text-white shadow-sm flex items-center gap-1">
                             <i class="ph-fill ph-trophy"></i> Better Value
                         </span>
                     </div>
@@ -422,7 +424,7 @@
                         <!-- Populated by JS -->
                     </p>
                 </div>
-                <button onclick="saveCurrentCalculation('compare')" class="shrink-0 w-full sm:w-auto px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-sm">
+                <button onclick="saveCurrentCalculation('compare')" class="shrink-0 w-full sm:w-auto px-4 py-2.5 rounded-xl bg-slate-900/5 hover:bg-slate-900/10 dark:bg-white/15 dark:hover:bg-white/25 active:scale-95 text-slate-800 dark:text-white text-xs font-bold backdrop-blur-xs transition flex items-center justify-center gap-1.5 border border-slate-900/15 dark:border-white/20">
                     <i class="ph-bold ph-bookmark-simple"></i>
                     Save Comparison
                 </button>
@@ -440,7 +442,7 @@
                     <span id="saved-count" class="text-xs font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">0</span>
                 </div>
                 <button onclick="clearHistory()" id="clear-history-btn" class="hidden text-xs font-semibold text-rose-500 hover:text-rose-600 flex items-center gap-1 transition">
-                    <i class="ph ph-trash"></i> Clear All
+                     Clear All
                 </button>
             </div>
 
